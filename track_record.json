@@ -1,7 +1,7 @@
 {
   "_meta": {
     "created": "2026-07-02T21:36:20.214972+02:00",
-    "lastUpdate": "2026-12-01T10:27:14.127309+01:00"
+    "lastUpdate": "2026-12-02T05:57:54.923580+01:00"
   },
   "records": {
     "monthly_pick:MU:2026-07-02": {
@@ -10557,7 +10557,15 @@
         "valuation": 8,
         "timing": 50
       },
-      "outcomes": {},
+      "outcomes": {
+        "1w": {
+          "exitDate": "2026-12-01",
+          "exitPrice": 475.46,
+          "return": -1.87,
+          "relativeReturn": -4.18,
+          "success": false
+        }
+      },
       "episodeDays": 1
     },
     "strong_signal:CAT:2026-11-24": {
@@ -10584,8 +10592,16 @@
         "buyWeight": 7,
         "sellWeight": 23
       },
-      "outcomes": {},
-      "episodeDays": 1
+      "outcomes": {
+        "1w": {
+          "exitDate": "2026-12-01",
+          "exitPrice": 590.01,
+          "return": -15.59,
+          "relativeReturn": -13.28,
+          "success": false
+        }
+      },
+      "episodeDays": 2
     },
     "strong_signal:SNAP:2026-11-24": {
       "ticker": "SNAP",
@@ -10611,8 +10627,16 @@
         "buyWeight": 10,
         "sellWeight": 22
       },
-      "outcomes": {},
-      "episodeDays": 1
+      "outcomes": {
+        "1w": {
+          "exitDate": "2026-12-01",
+          "exitPrice": 5.94,
+          "return": -30.55,
+          "relativeReturn": -28.24,
+          "success": false
+        }
+      },
+      "episodeDays": 2
     },
     "strong_signal:NVDA:2026-11-24": {
       "ticker": "NVDA",
@@ -10638,8 +10662,16 @@
         "buyWeight": 14,
         "sellWeight": 24
       },
-      "outcomes": {},
-      "episodeDays": 1
+      "outcomes": {
+        "1w": {
+          "exitDate": "2026-12-01",
+          "exitPrice": 156.67,
+          "return": -24.81,
+          "relativeReturn": -22.5,
+          "success": false
+        }
+      },
+      "episodeDays": 2
     },
     "strong_signal:META:2026-11-24": {
       "ticker": "META",
@@ -10665,8 +10697,16 @@
         "buyWeight": 7,
         "sellWeight": 25
       },
-      "outcomes": {},
-      "episodeDays": 4
+      "outcomes": {
+        "1w": {
+          "exitDate": "2026-12-01",
+          "exitPrice": 647.97,
+          "return": -15.54,
+          "relativeReturn": -13.23,
+          "success": false
+        }
+      },
+      "episodeDays": 5
     },
     "strong_signal:MSTR:2026-11-24": {
       "ticker": "MSTR",
@@ -10692,7 +10732,15 @@
         "buyWeight": 9,
         "sellWeight": 18
       },
-      "outcomes": {},
+      "outcomes": {
+        "1w": {
+          "exitDate": "2026-12-01",
+          "exitPrice": 85.39,
+          "return": -9.76,
+          "relativeReturn": -7.45,
+          "success": false
+        }
+      },
       "episodeDays": 1
     },
     "strong_signal:BLK:2026-11-24": {
@@ -10719,7 +10767,15 @@
         "buyWeight": 13,
         "sellWeight": 5
       },
-      "outcomes": {},
+      "outcomes": {
+        "1w": {
+          "exitDate": "2026-12-01",
+          "exitPrice": 1166.45,
+          "return": 5.88,
+          "relativeReturn": 3.57,
+          "success": true
+        }
+      },
       "episodeDays": 1
     },
     "strong_signal:BABA:2026-11-24": {
@@ -10746,7 +10802,15 @@
         "buyWeight": 5,
         "sellWeight": 18
       },
-      "outcomes": {},
+      "outcomes": {
+        "1w": {
+          "exitDate": "2026-12-01",
+          "exitPrice": 88.55,
+          "return": -9.21,
+          "relativeReturn": -6.91,
+          "success": false
+        }
+      },
       "episodeDays": 1
     },
     "strong_signal:HOOD:2026-11-24": {
@@ -10773,8 +10837,16 @@
         "buyWeight": 6,
         "sellWeight": 21
       },
-      "outcomes": {},
-      "episodeDays": 1
+      "outcomes": {
+        "1w": {
+          "exitDate": "2026-12-01",
+          "exitPrice": 73.83,
+          "return": -18.76,
+          "relativeReturn": -16.45,
+          "success": false
+        }
+      },
+      "episodeDays": 2
     },
     "strong_signal:GILD:2026-11-27": {
       "ticker": "GILD",
@@ -10880,7 +10952,7 @@
         "sellWeight": 13
       },
       "outcomes": {},
-      "episodeDays": 3
+      "episodeDays": 4
     },
     "strong_signal:AAPL:2026-11-30": {
       "ticker": "AAPL",
@@ -10933,7 +11005,7 @@
         "sellWeight": 14
       },
       "outcomes": {},
-      "episodeDays": 2
+      "episodeDays": 3
     },
     "strong_signal:ASMI:2026-12-01": {
       "ticker": "ASMI",
@@ -10960,7 +11032,7 @@
         "sellWeight": 18
       },
       "outcomes": {},
-      "episodeDays": 1
+      "episodeDays": 2
     },
     "strong_signal:COPX:2026-12-01": {
       "ticker": "COPX",
@@ -10987,7 +11059,7 @@
         "sellWeight": 36
       },
       "outcomes": {},
-      "episodeDays": 2
+      "episodeDays": 3
     },
     "strong_signal:YASKAWA:2026-12-01": {
       "ticker": "YASKAWA",
@@ -11014,7 +11086,7 @@
         "sellWeight": 25
       },
       "outcomes": {},
-      "episodeDays": 2
+      "episodeDays": 3
     },
     "strong_signal:ODFL:2026-12-01": {
       "ticker": "ODFL",
@@ -11041,7 +11113,7 @@
         "sellWeight": 13
       },
       "outcomes": {},
-      "episodeDays": 2
+      "episodeDays": 3
     },
     "strong_signal:ADYEN:2026-12-01": {
       "ticker": "ADYEN",
@@ -11068,16 +11140,96 @@
         "sellWeight": 17
       },
       "outcomes": {},
+      "episodeDays": 2
+    },
+    "strong_signal:GOOGL:2026-12-02": {
+      "ticker": "GOOGL",
+      "type": "strong_signal",
+      "direction": "SELL",
+      "date": "2026-12-02",
+      "entryPrice": 299.98,
+      "benchEntry": 7404.2001953125,
+      "currency": "$",
+      "snapshot": {
+        "overall": "STERK VERKOOP",
+        "composite": 55,
+        "timing": 27
+      },
+      "drivers": {
+        "drivers": [
+          "FIB:TP",
+          "MACD:1M",
+          "TREND:1W",
+          "MACD:1W"
+        ],
+        "beslissend": null,
+        "buyWeight": 5,
+        "sellWeight": 21
+      },
+      "outcomes": {},
+      "episodeDays": 1
+    },
+    "caution:NET:2026-12-02": {
+      "ticker": "NET",
+      "type": "caution",
+      "direction": "SELL",
+      "date": "2026-12-02",
+      "entryPrice": 332.5,
+      "benchEntry": 7404.2001953125,
+      "currency": "$",
+      "snapshot": {
+        "overall": "CAUTION (overextended)",
+        "composite": 42,
+        "timing": 47
+      },
+      "drivers": {
+        "drivers": [
+          "FIB:TP",
+          "FIB:1D",
+          "MACD:1W"
+        ],
+        "beslissend": null,
+        "buyWeight": 16,
+        "sellWeight": 9
+      },
+      "outcomes": {},
+      "episodeDays": 1
+    },
+    "strong_signal:ROK:2026-12-02": {
+      "ticker": "ROK",
+      "type": "strong_signal",
+      "direction": "SELL",
+      "date": "2026-12-02",
+      "entryPrice": 407.74,
+      "benchEntry": 7404.2001953125,
+      "currency": "$",
+      "snapshot": {
+        "overall": "STERK VERKOOP",
+        "composite": 50,
+        "timing": 38
+      },
+      "drivers": {
+        "drivers": [
+          "MACD:1M",
+          "TREND:1W",
+          "MACD:1W",
+          "EMA:1D"
+        ],
+        "beslissend": null,
+        "buyWeight": 5,
+        "sellWeight": 13
+      },
+      "outcomes": {},
       "episodeDays": 1
     }
   },
   "accuracy": {
     "monthly_pick": {
       "1w": {
-        "n": 25,
-        "avgReturn": 1.21,
-        "avgRelativeReturn": 2.14,
-        "accuracy": 80.0,
+        "n": 26,
+        "avgReturn": 1.09,
+        "avgRelativeReturn": 1.88,
+        "accuracy": 76.9,
         "status": "ok",
         "accuracyShown": true
       },
@@ -11104,10 +11256,10 @@
     },
     "strong_signal": {
       "1w": {
-        "n": 192,
-        "avgReturn": -0.74,
-        "avgRelativeReturn": -0.82,
-        "accuracy": 47.9,
+        "n": 200,
+        "avgReturn": -1.31,
+        "avgRelativeReturn": -1.38,
+        "accuracy": 46.5,
         "status": "ok",
         "accuracyShown": true
       },
@@ -11177,23 +11329,23 @@
     "n": 92,
     "baseRates": [
       {
-        "action": "HOLD",
-        "n": 31,
-        "pct": 33.7,
-        "verdict": "weinig discriminerend",
-        "color": "orange"
-      },
-      {
-        "action": "VERKOOP",
-        "n": 22,
-        "pct": 23.9,
+        "action": "STERK VERKOOP",
+        "n": 27,
+        "pct": 29.3,
         "verdict": "discriminerend",
         "color": "green"
       },
       {
-        "action": "STERK VERKOOP",
-        "n": 20,
-        "pct": 21.7,
+        "action": "VERKOOP",
+        "n": 25,
+        "pct": 27.2,
+        "verdict": "discriminerend",
+        "color": "green"
+      },
+      {
+        "action": "HOLD",
+        "n": 17,
+        "pct": 18.5,
         "verdict": "discriminerend",
         "color": "green"
       },
@@ -11205,37 +11357,30 @@
         "color": "green"
       },
       {
-        "action": "LICHT VERKOOP",
+        "action": "LICHT KOOP",
+        "n": 5,
+        "pct": 5.4,
+        "verdict": "discriminerend",
+        "color": "green"
+      },
+      {
+        "action": "CAUTION (overextended)",
         "n": 3,
         "pct": 3.3,
         "verdict": "discriminerend",
         "color": "green"
       },
       {
-        "action": "LICHT KOOP",
-        "n": 2,
-        "pct": 2.2,
-        "verdict": "zeldzaam (weinig observaties)",
-        "color": "gray"
-      },
-      {
-        "action": "CAUTION (overextended)",
-        "n": 2,
-        "pct": 2.2,
-        "verdict": "zeldzaam (weinig observaties)",
-        "color": "gray"
-      },
-      {
         "action": "NEUTRAAL",
-        "n": 1,
-        "pct": 1.1,
-        "verdict": "zeldzaam (weinig observaties)",
-        "color": "gray"
+        "n": 3,
+        "pct": 3.3,
+        "verdict": "discriminerend",
+        "color": "green"
       },
       {
-        "action": "STERK KOOP",
-        "n": 1,
-        "pct": 1.1,
+        "action": "LICHT VERKOOP",
+        "n": 2,
+        "pct": 2.2,
         "verdict": "zeldzaam (weinig observaties)",
         "color": "gray"
       }
@@ -11255,38 +11400,38 @@
         "key": "qual",
         "cells": [
           1.0,
-          0.32,
-          0.19,
+          0.21,
+          0.26,
           0.27,
-          -0.18,
-          0.8,
-          0.6
+          -0.12,
+          0.76,
+          0.59
         ]
       },
       {
         "label": "Waardering",
         "key": "val",
         "cells": [
-          0.32,
+          0.21,
           1.0,
-          -0.04,
-          -0.19,
-          0.18,
-          0.76,
-          0.79
+          -0.03,
+          -0.23,
+          0.23,
+          0.72,
+          0.74
         ]
       },
       {
         "label": "Timing",
         "key": "tim",
         "cells": [
-          0.19,
-          -0.04,
+          0.26,
+          -0.03,
           1.0,
-          0.67,
-          0.15,
-          0.36,
-          -0.2
+          0.75,
+          0.11,
+          0.4,
+          -0.25
         ]
       },
       {
@@ -11294,50 +11439,50 @@
         "key": "trd",
         "cells": [
           0.27,
-          -0.19,
-          0.67,
+          -0.23,
+          0.75,
           1.0,
-          -0.56,
+          -0.47,
           0.21,
-          -0.52
+          -0.53
         ]
       },
       {
         "label": "Instap",
         "key": "ent",
         "cells": [
-          -0.18,
-          0.18,
-          0.15,
-          -0.56,
+          -0.12,
+          0.23,
+          0.11,
+          -0.47,
           1.0,
-          0.05,
-          0.44
+          0.1,
+          0.38
         ]
       },
       {
         "label": "Composiet",
         "key": "comp",
         "cells": [
-          0.8,
           0.76,
-          0.36,
+          0.72,
+          0.4,
           0.21,
-          0.05,
+          0.1,
           1.0,
-          0.75
+          0.72
         ]
       },
       {
         "label": "Koopkans",
         "key": "opp",
         "cells": [
-          0.6,
-          0.79,
-          -0.2,
-          -0.52,
-          0.44,
-          0.75,
+          0.59,
+          0.74,
+          -0.25,
+          -0.53,
+          0.38,
+          0.72,
           1.0
         ]
       }
@@ -11356,11 +11501,11 @@
     "KNSL": "sig:caution:SELL",
     "WM": "sig:strong_signal:SELL",
     "PLTR": null,
-    "CAT": null,
+    "CAT": "sig:strong_signal:SELL",
     "ASML": null,
-    "ASMI": null,
+    "ASMI": "sig:strong_signal:SELL",
     "MU": null,
-    "GOOGL": null,
+    "GOOGL": "sig:strong_signal:SELL",
     "AMZN": null,
     "ORCL": null,
     "KO": null,
@@ -11382,12 +11527,12 @@
     "MELI": null,
     "III": null,
     "SHOP": null,
-    "NET": null,
+    "NET": "sig:caution:SELL",
     "CRWV": null,
     "MSFT": null,
     "MTLS": null,
-    "SNAP": null,
-    "NVDA": null,
+    "SNAP": "sig:strong_signal:SELL",
+    "NVDA": "sig:strong_signal:SELL",
     "NKE": null,
     "DIE": null,
     "SOF": null,
@@ -11401,7 +11546,7 @@
     "COPX": "sig:strong_signal:SELL",
     "ROBO": null,
     "MSTR": null,
-    "AAPL": "sig:strong_signal:BUY",
+    "AAPL": null,
     "NFLX": null,
     "DIS": null,
     "BLK": null,
@@ -11412,13 +11557,13 @@
     "FANUC": "sig:strong_signal:SELL",
     "YASKAWA": "sig:strong_signal:SELL",
     "SOFTBANK": null,
-    "ROK": null,
+    "ROK": "sig:strong_signal:SELL",
     "TER": null,
     "ISRG": null,
     "CGNX": null,
     "NOVT": null,
     "ANET": null,
-    "HOOD": null,
+    "HOOD": "sig:strong_signal:SELL",
     "TSCO": null,
     "ODFL": "sig:strong_signal:SELL",
     "HWM": "sig:strong_signal:SELL",
@@ -11442,103 +11587,6 @@
   },
   "_outcomeFormulaVersion": 2,
   "_verdictHistory": {
-    "2026-11-16": {
-      "verdicts": {
-        "ADYEN": "VERKOOP",
-        "NU": "STERK VERKOOP",
-        "RELY": "HOLD",
-        "DLO": "LICHT KOOP",
-        "GLBE": "KOOP",
-        "TOST": "LICHT KOOP",
-        "IOT": "KOOP",
-        "KNSL": "LICHT VERKOOP",
-        "WM": "STERK VERKOOP",
-        "PLTR": "VERKOOP",
-        "CAT": "STERK VERKOOP",
-        "ASML": "VERKOOP",
-        "ASMI": "VERKOOP",
-        "MU": "VERKOOP",
-        "GOOGL": "STERK VERKOOP",
-        "AMZN": "LICHT KOOP",
-        "ORCL": "VERKOOP",
-        "KO": "KOOP",
-        "MC": "VERKOOP",
-        "LHX": "NEUTRAAL",
-        "MOGA": "VERKOOP",
-        "TDG": "VERKOOP",
-        "KTOS": "STERK VERKOOP",
-        "RKLB": "STERK VERKOOP",
-        "OPEN": "VERKOOP",
-        "SDGR": "HOLD",
-        "BNGO": "HOLD",
-        "GAW": "STERK VERKOOP",
-        "MNST": "KOOP",
-        "V": "STERK VERKOOP",
-        "KPG": "VERKOOP",
-        "ADM": "CAUTION (overextended)",
-        "AON": "VERKOOP",
-        "MELI": "VERKOOP",
-        "III": "VERKOOP",
-        "SHOP": "HOLD",
-        "NET": "HOLD",
-        "CRWV": "VERKOOP",
-        "MSFT": "KOOP",
-        "MTLS": "HOLD",
-        "SNAP": "HOLD",
-        "NVDA": "HOLD",
-        "NKE": "VERKOOP",
-        "DIE": "KOOP",
-        "SOF": "KOOP",
-        "AIR": "STERK VERKOOP",
-        "ALFEN": "HOLD",
-        "LOTB": "KOOP",
-        "VOW": "VERKOOP",
-        "EL": "KOOP",
-        "META": "VERKOOP",
-        "VST": "STERK VERKOOP",
-        "COPX": "HOLD",
-        "ROBO": "VERKOOP",
-        "MSTR": "HOLD",
-        "AAPL": "STERK KOOP",
-        "NFLX": "VERKOOP",
-        "DIS": "KOOP",
-        "BLK": "KOOP",
-        "BABA": "HOLD",
-        "NABTESCO": "VERKOOP",
-        "HARMONIC": "VERKOOP",
-        "KEYENCE": "VERKOOP",
-        "FANUC": "STERK VERKOOP",
-        "YASKAWA": "NEUTRAAL",
-        "SOFTBANK": "NEUTRAAL",
-        "ROK": "NEUTRAAL",
-        "TER": "HOLD",
-        "ISRG": "LICHT VERKOOP",
-        "CGNX": "VERKOOP",
-        "NOVT": "HOLD",
-        "ANET": "VERKOOP",
-        "HOOD": "HOLD",
-        "TSCO": "KOOP",
-        "ODFL": "HOLD",
-        "HWM": "STERK VERKOOP",
-        "SNDK": "HOLD",
-        "IONQ": "STERK VERKOOP",
-        "RGTI": "STERK VERKOOP",
-        "QBTS": "STERK VERKOOP",
-        "UBTECH": "VERKOOP",
-        "SYM": "STERK VERKOOP",
-        "SERV": "VERKOOP",
-        "RR": "VERKOOP",
-        "PL": "STERK VERKOOP",
-        "RDDT": "VERKOOP",
-        "NOW": "HOLD",
-        "GILD": "KOOP",
-        "DDOG": "VERKOOP",
-        "ARCC": "VERKOOP",
-        "ONON": "VERKOOP",
-        "ARCG": "HOLD"
-      },
-      "pick": "MNST"
-    },
     "2026-11-17": {
       "verdicts": {
         "ADYEN": "VERKOOP",
@@ -12597,6 +12645,103 @@
         "RR": "VERKOOP",
         "PL": "STERK VERKOOP",
         "RDDT": "HOLD",
+        "NOW": "HOLD",
+        "GILD": "KOOP",
+        "DDOG": "HOLD",
+        "ARCC": "VERKOOP",
+        "ONON": "VERKOOP",
+        "ARCG": "HOLD"
+      },
+      "pick": "MSFT"
+    },
+    "2026-12-02": {
+      "verdicts": {
+        "ADYEN": "STERK VERKOOP",
+        "NU": "STERK VERKOOP",
+        "RELY": "LICHT KOOP",
+        "DLO": "HOLD",
+        "GLBE": "HOLD",
+        "TOST": "LICHT KOOP",
+        "IOT": "LICHT KOOP",
+        "KNSL": "CAUTION (overextended)",
+        "WM": "STERK VERKOOP",
+        "PLTR": "VERKOOP",
+        "CAT": "STERK VERKOOP",
+        "ASML": "NEUTRAAL",
+        "ASMI": "STERK VERKOOP",
+        "MU": "HOLD",
+        "GOOGL": "STERK VERKOOP",
+        "AMZN": "VERKOOP",
+        "ORCL": "HOLD",
+        "KO": "KOOP",
+        "MC": "VERKOOP",
+        "LHX": "VERKOOP",
+        "MOGA": "VERKOOP",
+        "TDG": "VERKOOP",
+        "KTOS": "STERK VERKOOP",
+        "RKLB": "STERK VERKOOP",
+        "OPEN": "VERKOOP",
+        "SDGR": "HOLD",
+        "BNGO": "HOLD",
+        "GAW": "STERK VERKOOP",
+        "MNST": "NEUTRAAL",
+        "V": "STERK VERKOOP",
+        "KPG": "VERKOOP",
+        "ADM": "CAUTION (overextended)",
+        "AON": "LICHT KOOP",
+        "MELI": "VERKOOP",
+        "III": "VERKOOP",
+        "SHOP": "HOLD",
+        "NET": "CAUTION (overextended)",
+        "CRWV": "VERKOOP",
+        "MSFT": "KOOP",
+        "MTLS": "HOLD",
+        "SNAP": "STERK VERKOOP",
+        "NVDA": "STERK VERKOOP",
+        "NKE": "VERKOOP",
+        "DIE": "KOOP",
+        "SOF": "KOOP",
+        "AIR": "VERKOOP",
+        "ALFEN": "STERK VERKOOP",
+        "LOTB": "KOOP",
+        "VOW": "VERKOOP",
+        "EL": "KOOP",
+        "META": "STERK VERKOOP",
+        "VST": "STERK VERKOOP",
+        "COPX": "STERK VERKOOP",
+        "ROBO": "VERKOOP",
+        "MSTR": "HOLD",
+        "AAPL": "KOOP",
+        "NFLX": "VERKOOP",
+        "DIS": "KOOP",
+        "BLK": "KOOP",
+        "BABA": "VERKOOP",
+        "NABTESCO": "HOLD",
+        "HARMONIC": "NEUTRAAL",
+        "KEYENCE": "LICHT KOOP",
+        "FANUC": "STERK VERKOOP",
+        "YASKAWA": "STERK VERKOOP",
+        "SOFTBANK": "HOLD",
+        "ROK": "STERK VERKOOP",
+        "TER": "HOLD",
+        "ISRG": "LICHT VERKOOP",
+        "CGNX": "VERKOOP",
+        "NOVT": "HOLD",
+        "ANET": "VERKOOP",
+        "HOOD": "STERK VERKOOP",
+        "TSCO": "LICHT VERKOOP",
+        "ODFL": "STERK VERKOOP",
+        "HWM": "STERK VERKOOP",
+        "SNDK": "HOLD",
+        "IONQ": "STERK VERKOOP",
+        "RGTI": "STERK VERKOOP",
+        "QBTS": "STERK VERKOOP",
+        "UBTECH": "VERKOOP",
+        "SYM": "STERK VERKOOP",
+        "SERV": "VERKOOP",
+        "RR": "VERKOOP",
+        "PL": "STERK VERKOOP",
+        "RDDT": "VERKOOP",
         "NOW": "HOLD",
         "GILD": "KOOP",
         "DDOG": "HOLD",
