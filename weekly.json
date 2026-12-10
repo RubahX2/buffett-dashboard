@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-09T23:44:18.247468+01:00",
-  "generatedAtHuman": "Wednesday 09 December 2026 om 23:44",
+  "generatedAt": "2026-12-10T05:52:13.913328+01:00",
+  "generatedAtHuman": "Thursday 10 December 2026 om 05:52",
   "periodLabel": "sinds ~1 week geleden",
   "changes": [
     {
@@ -25,18 +25,60 @@
         {
           "type": "price",
           "dir": "up",
-          "text": "Koers +8.3% deze week ($142\u2192$154)"
+          "text": "Koers +9.3% deze week ($141\u2192$154)"
         }
       ]
     },
     {
-      "ticker": "KEYENCE",
+      "ticker": "ASML",
+      "daysAgo": 7,
+      "changes": [
+        {
+          "type": "composite",
+          "dir": "down",
+          "text": "Composiet 54 \u2193 49"
+        },
+        {
+          "type": "valuation",
+          "dir": "neutral",
+          "text": "Waardering: Aan de dure kant (PEG 2.5\u20133.5) \u2192 Duur (PEG > 3.5)"
+        },
+        {
+          "type": "signal",
+          "dir": "up",
+          "text": "Signaal: HOLD \u2192 VERKOOP"
+        }
+      ]
+    },
+    {
+      "ticker": "DIE",
+      "daysAgo": 7,
+      "changes": [
+        {
+          "type": "composite",
+          "dir": "down",
+          "text": "Composiet 54 \u2193 40"
+        },
+        {
+          "type": "valuation",
+          "dir": "neutral",
+          "text": "Waardering: Neutraal (PEG 1.5\u20132.5) \u2192 Duur (PEG > 3.5)"
+        },
+        {
+          "type": "signal",
+          "dir": "neutral",
+          "text": "Signaal: KOOP \u2192 STERK KOOP"
+        }
+      ]
+    },
+    {
+      "ticker": "SOFTBANK",
       "daysAgo": 7,
       "changes": [
         {
           "type": "composite",
           "dir": "up",
-          "text": "Composiet 42 \u2191 68"
+          "text": "Composiet 33 \u2191 59"
         },
         {
           "type": "valuation",
@@ -44,9 +86,30 @@
           "text": "Waardering: Duur (PEG > 3.5) \u2192 Aantrekkelijk (PEG < 1)"
         },
         {
-          "type": "signal",
+          "type": "price",
+          "dir": "up",
+          "text": "Koers +11.7% deze week ($3135\u2192$3502)"
+        }
+      ]
+    },
+    {
+      "ticker": "TER",
+      "daysAgo": 7,
+      "changes": [
+        {
+          "type": "valuation",
           "dir": "neutral",
-          "text": "Signaal: VERKOOP \u2192 KOOP"
+          "text": "Waardering: Duur (PEG > 3.5) \u2192 Aan de dure kant (PEG 2.5\u20133.5)"
+        },
+        {
+          "type": "signal",
+          "dir": "up",
+          "text": "Signaal: HOLD \u2192 STERK VERKOOP"
+        },
+        {
+          "type": "price",
+          "dir": "down",
+          "text": "Koers -9.8% deze week ($253\u2192$229)"
         }
       ]
     },
@@ -67,55 +130,87 @@
         {
           "type": "price",
           "dir": "down",
-          "text": "Koers -16.6% deze week ($43\u2192$36)"
+          "text": "Koers -12.7% deze week ($41\u2192$36)"
         }
       ]
     },
     {
-      "ticker": "SDGR",
+      "ticker": "ASMI",
       "daysAgo": 7,
       "changes": [
         {
-          "type": "signal",
+          "type": "composite",
+          "dir": "down",
+          "text": "Composiet 66 \u2193 45"
+        },
+        {
+          "type": "valuation",
           "dir": "neutral",
-          "text": "Signaal: LICHT KOOP \u2192 HOLD"
+          "text": "Waardering: Redelijk (PEG 1\u20131.5) \u2192 Duur (PEG > 3.5)"
+        }
+      ]
+    },
+    {
+      "ticker": "ORCL",
+      "daysAgo": 7,
+      "changes": [
+        {
+          "type": "valuation",
+          "dir": "neutral",
+          "text": "Waardering: Redelijk (PEG 1\u20131.5) \u2192 Aantrekkelijk (PEG < 1)"
         },
         {
           "type": "price",
           "dir": "down",
-          "text": "Koers -14.6% deze week ($28\u2192$24)"
+          "text": "Koers -8.4% deze week ($108\u2192$99)"
         }
       ]
     },
     {
-      "ticker": "NET",
+      "ticker": "GAW",
       "daysAgo": 7,
       "changes": [
         {
           "type": "composite",
           "dir": "down",
-          "text": "Composiet 42 \u2193 37"
+          "text": "Composiet 53 \u2193 44"
         },
         {
-          "type": "signal",
-          "dir": "up",
-          "text": "Signaal: CAUTION (overextended) \u2192 LICHT KOOP"
+          "type": "valuation",
+          "dir": "neutral",
+          "text": "Waardering: Neutraal (PEG 1.5\u20132.5) \u2192 Duur (PEG > 3.5)"
         }
       ]
     },
     {
-      "ticker": "LOTB",
+      "ticker": "ADM",
       "daysAgo": 7,
       "changes": [
         {
           "type": "composite",
           "dir": "down",
-          "text": "Composiet 43 \u2193 38"
+          "text": "Composiet 56 \u2193 47"
         },
         {
-          "type": "rsi",
+          "type": "valuation",
+          "dir": "neutral",
+          "text": "Waardering: Neutraal (PEG 1.5\u20132.5) \u2192 Duur (PEG > 3.5)"
+        }
+      ]
+    },
+    {
+      "ticker": "III",
+      "daysAgo": 7,
+      "changes": [
+        {
+          "type": "composite",
           "dir": "down",
-          "text": "RSI weekly overbought (74)"
+          "text": "Composiet 68 \u2193 46"
+        },
+        {
+          "type": "valuation",
+          "dir": "neutral",
+          "text": "Waardering: Aantrekkelijk (PEG < 1) \u2192 Duur (PEG > 3.5)"
         }
       ]
     },
@@ -136,13 +231,13 @@
       ]
     },
     {
-      "ticker": "SOFTBANK",
+      "ticker": "KEYENCE",
       "daysAgo": 7,
       "changes": [
         {
           "type": "composite",
           "dir": "up",
-          "text": "Composiet 31 \u2191 59"
+          "text": "Composiet 43 \u2191 68"
         },
         {
           "type": "valuation",
@@ -152,40 +247,40 @@
       ]
     },
     {
-      "ticker": "RGTI",
+      "ticker": "ADYEN",
       "daysAgo": 7,
       "changes": [
         {
           "type": "composite",
           "dir": "down",
-          "text": "Composiet 41 \u2193 35"
+          "text": "Composiet 60 \u2193 39"
         },
         {
-          "type": "price",
-          "dir": "up",
-          "text": "Koers +15.3% deze week ($10\u2192$11)"
+          "type": "valuation",
+          "dir": "neutral",
+          "text": "Waardering: Neutraal (PEG 1.5\u20132.5) \u2192 Duur (PEG > 3.5)"
         }
       ]
     },
     {
-      "ticker": "ASML",
+      "ticker": "CAT",
+      "daysAgo": 7,
+      "changes": [
+        {
+          "type": "valuation",
+          "dir": "neutral",
+          "text": "Waardering: Aan de dure kant (PEG 2.5\u20133.5) \u2192 Neutraal (PEG 1.5\u20132.5)"
+        }
+      ]
+    },
+    {
+      "ticker": "MU",
       "daysAgo": 7,
       "changes": [
         {
           "type": "signal",
           "dir": "up",
           "text": "Signaal: HOLD \u2192 VERKOOP"
-        }
-      ]
-    },
-    {
-      "ticker": "ASMI",
-      "daysAgo": 7,
-      "changes": [
-        {
-          "type": "signal",
-          "dir": "up",
-          "text": "Signaal: HOLD \u2192 STERK VERKOOP"
         }
       ]
     },
@@ -201,13 +296,13 @@
       ]
     },
     {
-      "ticker": "ORCL",
+      "ticker": "LHX",
       "daysAgo": 7,
       "changes": [
         {
-          "type": "valuation",
+          "type": "signal",
           "dir": "neutral",
-          "text": "Waardering: Redelijk (PEG 1\u20131.5) \u2192 Aantrekkelijk (PEG < 1)"
+          "text": "Signaal: VERKOOP \u2192 LICHT VERKOOP"
         }
       ]
     },
@@ -218,18 +313,7 @@
         {
           "type": "signal",
           "dir": "neutral",
-          "text": "Signaal: HOLD \u2192 NEUTRAAL"
-        }
-      ]
-    },
-    {
-      "ticker": "GAW",
-      "daysAgo": 7,
-      "changes": [
-        {
-          "type": "price",
-          "dir": "down",
-          "text": "Koers -9.1% deze week ($16350\u2192$14870)"
+          "text": "Signaal: VERKOOP \u2192 NEUTRAAL"
         }
       ]
     },
@@ -239,8 +323,19 @@
       "changes": [
         {
           "type": "signal",
-          "dir": "up",
-          "text": "Signaal: NEUTRAAL \u2192 KOOP"
+          "dir": "neutral",
+          "text": "Signaal: VERKOOP \u2192 KOOP"
+        }
+      ]
+    },
+    {
+      "ticker": "V",
+      "daysAgo": 7,
+      "changes": [
+        {
+          "type": "composite",
+          "dir": "down",
+          "text": "Composiet 57 \u2193 52"
         }
       ]
     },
@@ -250,8 +345,19 @@
       "changes": [
         {
           "type": "signal",
-          "dir": "down",
-          "text": "Signaal: LICHT KOOP \u2192 LICHT VERKOOP"
+          "dir": "up",
+          "text": "Signaal: HOLD \u2192 LICHT VERKOOP"
+        }
+      ]
+    },
+    {
+      "ticker": "NET",
+      "daysAgo": 7,
+      "changes": [
+        {
+          "type": "signal",
+          "dir": "up",
+          "text": "Signaal: CAUTION (overextended) \u2192 LICHT KOOP"
         }
       ]
     },
@@ -262,7 +368,7 @@
         {
           "type": "price",
           "dir": "down",
-          "text": "Koers -10.1% deze week ($52\u2192$47)"
+          "text": "Koers -15.6% deze week ($56\u2192$47)"
         }
       ]
     },
@@ -295,7 +401,7 @@
         {
           "type": "price",
           "dir": "down",
-          "text": "Koers -12.7% deze week ($152\u2192$133)"
+          "text": "Koers -11.2% deze week ($150\u2192$133)"
         }
       ]
     },
@@ -304,31 +410,31 @@
       "daysAgo": 7,
       "changes": [
         {
-          "type": "signal",
+          "type": "valuation",
           "dir": "neutral",
-          "text": "Signaal: KOOP \u2192 LICHT KOOP"
+          "text": "Waardering: Aan de dure kant (PEG 2.5\u20133.5) \u2192 Duur (PEG > 3.5)"
         }
       ]
     },
     {
-      "ticker": "ALFEN",
+      "ticker": "LOTB",
       "daysAgo": 7,
       "changes": [
         {
-          "type": "signal",
-          "dir": "neutral",
-          "text": "Signaal: STERK VERKOOP \u2192 NEUTRAAL"
-        }
-      ]
-    },
-    {
-      "ticker": "MSTR",
-      "daysAgo": 7,
-      "changes": [
-        {
-          "type": "price",
+          "type": "rsi",
           "dir": "down",
-          "text": "Koers -17.6% deze week ($85\u2192$70)"
+          "text": "RSI weekly overbought (74)"
+        }
+      ]
+    },
+    {
+      "ticker": "BABA",
+      "daysAgo": 7,
+      "changes": [
+        {
+          "type": "composite",
+          "dir": "down",
+          "text": "Composiet 28 \u2193 23"
         }
       ]
     },
@@ -339,40 +445,7 @@
         {
           "type": "signal",
           "dir": "up",
-          "text": "Signaal: NEUTRAAL \u2192 VERKOOP"
-        }
-      ]
-    },
-    {
-      "ticker": "TER",
-      "daysAgo": 7,
-      "changes": [
-        {
-          "type": "signal",
-          "dir": "up",
-          "text": "Signaal: HOLD \u2192 STERK VERKOOP"
-        }
-      ]
-    },
-    {
-      "ticker": "IONQ",
-      "daysAgo": 7,
-      "changes": [
-        {
-          "type": "price",
-          "dir": "up",
-          "text": "Koers +14.7% deze week ($28\u2192$32)"
-        }
-      ]
-    },
-    {
-      "ticker": "QBTS",
-      "daysAgo": 7,
-      "changes": [
-        {
-          "type": "price",
-          "dir": "up",
-          "text": "Koers +12.5% deze week ($9\u2192$10)"
+          "text": "Signaal: NEUTRAAL \u2192 LICHT KOOP"
         }
       ]
     },
@@ -383,7 +456,7 @@
         {
           "type": "composite",
           "dir": "up",
-          "text": "Composiet 35 \u2191 40"
+          "text": "Composiet 33 \u2191 41"
         }
       ]
     },
@@ -394,7 +467,7 @@
         {
           "type": "price",
           "dir": "down",
-          "text": "Koers -14.3% deze week ($3\u2192$2)"
+          "text": "Koers -14.6% deze week ($3\u2192$2)"
         }
       ]
     },
@@ -405,7 +478,7 @@
         {
           "type": "price",
           "dir": "down",
-          "text": "Koers -15.1% deze week ($1\u2192$1)"
+          "text": "Koers -21.5% deze week ($1\u2192$1)"
         }
       ]
     },
@@ -417,17 +490,6 @@
           "type": "signal",
           "dir": "neutral",
           "text": "Signaal: VERKOOP \u2192 KOOP"
-        }
-      ]
-    },
-    {
-      "ticker": "DDOG",
-      "daysAgo": 7,
-      "changes": [
-        {
-          "type": "signal",
-          "dir": "up",
-          "text": "Signaal: HOLD \u2192 VERKOOP"
         }
       ]
     },
@@ -454,6 +516,17 @@
       ]
     },
     {
+      "ticker": "VOW",
+      "daysAgo": 7,
+      "changes": [
+        {
+          "type": "valuation",
+          "dir": "neutral",
+          "text": "Waardering: Lage P/E (absoluut) \u2192 Zeer hoge P/E (absoluut)"
+        }
+      ]
+    },
+    {
       "ticker": "MC",
       "daysAgo": 7,
       "changes": [
@@ -465,17 +538,17 @@
       ]
     },
     {
-      "ticker": "NU",
+      "ticker": "IOT",
       "daysAgo": 7,
       "changes": [
         {
-          "type": "composite",
-          "dir": "down",
-          "text": "Composiet 68 \u2193 63"
+          "type": "signal",
+          "dir": "neutral",
+          "text": "Signaal: KOOP \u2192 LICHT KOOP"
         }
       ]
     }
   ],
-  "changedCount": 37,
+  "changedCount": 40,
   "note": "Toont enkel wat veranderde t.o.v. ~7 dagen geleden. Geen wijzigingen = stabiele week."
 }
