@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T05:52:13.913328+01:00",
-  "generatedAtHuman": "Thursday 10 December 2026 om 05:52",
+  "generatedAt": "2026-12-10T09:55:46.302929+01:00",
+  "generatedAtHuman": "Thursday 10 December 2026 om 09:55",
   "periodLabel": "sinds ~1 week geleden",
   "changes": [
     {
@@ -30,48 +30,6 @@
       ]
     },
     {
-      "ticker": "ASML",
-      "daysAgo": 7,
-      "changes": [
-        {
-          "type": "composite",
-          "dir": "down",
-          "text": "Composiet 54 \u2193 49"
-        },
-        {
-          "type": "valuation",
-          "dir": "neutral",
-          "text": "Waardering: Aan de dure kant (PEG 2.5\u20133.5) \u2192 Duur (PEG > 3.5)"
-        },
-        {
-          "type": "signal",
-          "dir": "up",
-          "text": "Signaal: HOLD \u2192 VERKOOP"
-        }
-      ]
-    },
-    {
-      "ticker": "DIE",
-      "daysAgo": 7,
-      "changes": [
-        {
-          "type": "composite",
-          "dir": "down",
-          "text": "Composiet 54 \u2193 40"
-        },
-        {
-          "type": "valuation",
-          "dir": "neutral",
-          "text": "Waardering: Neutraal (PEG 1.5\u20132.5) \u2192 Duur (PEG > 3.5)"
-        },
-        {
-          "type": "signal",
-          "dir": "neutral",
-          "text": "Signaal: KOOP \u2192 STERK KOOP"
-        }
-      ]
-    },
-    {
       "ticker": "SOFTBANK",
       "daysAgo": 7,
       "changes": [
@@ -88,7 +46,7 @@
         {
           "type": "price",
           "dir": "up",
-          "text": "Koers +11.7% deze week ($3135\u2192$3502)"
+          "text": "Koers +10.3% deze week ($3135\u2192$3458)"
         }
       ]
     },
@@ -135,18 +93,34 @@
       ]
     },
     {
+      "ticker": "ASML",
+      "daysAgo": 7,
+      "changes": [
+        {
+          "type": "composite",
+          "dir": "up",
+          "text": "Composiet 54 \u2191 60"
+        },
+        {
+          "type": "signal",
+          "dir": "up",
+          "text": "Signaal: HOLD \u2192 VERKOOP"
+        }
+      ]
+    },
+    {
       "ticker": "ASMI",
       "daysAgo": 7,
       "changes": [
         {
           "type": "composite",
-          "dir": "down",
-          "text": "Composiet 66 \u2193 45"
+          "dir": "up",
+          "text": "Composiet 66 \u2191 71"
         },
         {
-          "type": "valuation",
-          "dir": "neutral",
-          "text": "Waardering: Redelijk (PEG 1\u20131.5) \u2192 Duur (PEG > 3.5)"
+          "type": "price",
+          "dir": "down",
+          "text": "Koers -9.2% deze week ($663\u2192$602)"
         }
       ]
     },
@@ -167,50 +141,18 @@
       ]
     },
     {
-      "ticker": "GAW",
+      "ticker": "LOTB",
       "daysAgo": 7,
       "changes": [
         {
           "type": "composite",
           "dir": "down",
-          "text": "Composiet 53 \u2193 44"
+          "text": "Composiet 43 \u2193 38"
         },
         {
-          "type": "valuation",
-          "dir": "neutral",
-          "text": "Waardering: Neutraal (PEG 1.5\u20132.5) \u2192 Duur (PEG > 3.5)"
-        }
-      ]
-    },
-    {
-      "ticker": "ADM",
-      "daysAgo": 7,
-      "changes": [
-        {
-          "type": "composite",
+          "type": "rsi",
           "dir": "down",
-          "text": "Composiet 56 \u2193 47"
-        },
-        {
-          "type": "valuation",
-          "dir": "neutral",
-          "text": "Waardering: Neutraal (PEG 1.5\u20132.5) \u2192 Duur (PEG > 3.5)"
-        }
-      ]
-    },
-    {
-      "ticker": "III",
-      "daysAgo": 7,
-      "changes": [
-        {
-          "type": "composite",
-          "dir": "down",
-          "text": "Composiet 68 \u2193 46"
-        },
-        {
-          "type": "valuation",
-          "dir": "neutral",
-          "text": "Waardering: Aantrekkelijk (PEG < 1) \u2192 Duur (PEG > 3.5)"
+          "text": "RSI weekly overbought (74)"
         }
       ]
     },
@@ -243,22 +185,6 @@
           "type": "valuation",
           "dir": "neutral",
           "text": "Waardering: Duur (PEG > 3.5) \u2192 Aantrekkelijk (PEG < 1)"
-        }
-      ]
-    },
-    {
-      "ticker": "ADYEN",
-      "daysAgo": 7,
-      "changes": [
-        {
-          "type": "composite",
-          "dir": "down",
-          "text": "Composiet 60 \u2193 39"
-        },
-        {
-          "type": "valuation",
-          "dir": "neutral",
-          "text": "Waardering: Neutraal (PEG 1.5\u20132.5) \u2192 Duur (PEG > 3.5)"
         }
       ]
     },
@@ -314,6 +240,17 @@
           "type": "signal",
           "dir": "neutral",
           "text": "Signaal: VERKOOP \u2192 NEUTRAAL"
+        }
+      ]
+    },
+    {
+      "ticker": "GAW",
+      "daysAgo": 7,
+      "changes": [
+        {
+          "type": "price",
+          "dir": "down",
+          "text": "Koers -10.7% deze week ($16440\u2192$14680)"
         }
       ]
     },
@@ -406,24 +343,13 @@
       ]
     },
     {
-      "ticker": "SOF",
+      "ticker": "DIE",
       "daysAgo": 7,
       "changes": [
         {
-          "type": "valuation",
+          "type": "signal",
           "dir": "neutral",
-          "text": "Waardering: Aan de dure kant (PEG 2.5\u20133.5) \u2192 Duur (PEG > 3.5)"
-        }
-      ]
-    },
-    {
-      "ticker": "LOTB",
-      "daysAgo": 7,
-      "changes": [
-        {
-          "type": "rsi",
-          "dir": "down",
-          "text": "RSI weekly overbought (74)"
+          "text": "Signaal: KOOP \u2192 STERK KOOP"
         }
       ]
     },
@@ -456,7 +382,7 @@
         {
           "type": "composite",
           "dir": "up",
-          "text": "Composiet 33 \u2191 41"
+          "text": "Composiet 33 \u2191 40"
         }
       ]
     },
@@ -516,17 +442,6 @@
       ]
     },
     {
-      "ticker": "VOW",
-      "daysAgo": 7,
-      "changes": [
-        {
-          "type": "valuation",
-          "dir": "neutral",
-          "text": "Waardering: Lage P/E (absoluut) \u2192 Zeer hoge P/E (absoluut)"
-        }
-      ]
-    },
-    {
       "ticker": "MC",
       "daysAgo": 7,
       "changes": [
@@ -549,6 +464,6 @@
       ]
     }
   ],
-  "changedCount": 40,
+  "changedCount": 35,
   "note": "Toont enkel wat veranderde t.o.v. ~7 dagen geleden. Geen wijzigingen = stabiele week."
 }
