@@ -1,7 +1,7 @@
 {
   "_meta": {
     "created": "2026-07-02T21:36:20.214972+02:00",
-    "lastUpdate": "2026-12-15T05:01:28.975917+01:00"
+    "lastUpdate": "2026-12-15T12:08:06.376807+01:00"
   },
   "records": {
     "monthly_pick:MU:2026-07-02": {
@@ -7029,6 +7029,13 @@
           "return": 4.73,
           "relativeReturn": 7.24,
           "success": true
+        },
+        "13w": {
+          "exitDate": "2026-12-15",
+          "exitPrice": 198.5,
+          "return": -1.43,
+          "relativeReturn": null,
+          "success": false
         }
       },
       "episodeDays": 7
@@ -11828,7 +11835,7 @@
         "sellWeight": 13
       },
       "outcomes": {},
-      "episodeDays": 4
+      "episodeDays": 5
     },
     "strong_signal:SNAP:2026-12-11": {
       "ticker": "SNAP",
@@ -11855,7 +11862,7 @@
         "sellWeight": 13
       },
       "outcomes": {},
-      "episodeDays": 4
+      "episodeDays": 5
     },
     "strong_signal:BLK:2026-12-11": {
       "ticker": "BLK",
@@ -11909,7 +11916,7 @@
         "sellWeight": 27
       },
       "outcomes": {},
-      "episodeDays": 1
+      "episodeDays": 2
     }
   },
   "accuracy": {
@@ -11945,10 +11952,10 @@
     },
     "strong_signal": {
       "1w": {
-        "n": 217,
-        "avgReturn": null,
-        "avgRelativeReturn": null,
-        "accuracy": 45.2,
+        "n": 216,
+        "avgReturn": -1.22,
+        "avgRelativeReturn": -1.36,
+        "accuracy": 45.4,
         "status": "ok",
         "accuracyShown": true
       },
@@ -11961,10 +11968,10 @@
         "accuracyShown": true
       },
       "13w": {
-        "n": 128,
-        "avgReturn": 1.16,
+        "n": 129,
+        "avgReturn": 1.14,
         "avgRelativeReturn": 1.82,
-        "accuracy": 53.9,
+        "accuracy": 53.5,
         "status": "ok",
         "accuracyShown": true
       },
@@ -12096,89 +12103,89 @@
         "key": "qual",
         "cells": [
           1.0,
-          0.22,
-          0.29,
-          0.28,
-          -0.1,
-          0.78,
-          0.58
+          0.38,
+          0.32,
+          0.27,
+          -0.03,
+          0.84,
+          0.64
         ]
       },
       {
         "label": "Waardering",
         "key": "val",
         "cells": [
-          0.22,
+          0.38,
           1.0,
-          -0.12,
-          -0.19,
-          0.09,
-          0.72,
-          0.72
+          -0.07,
+          -0.2,
+          0.11,
+          0.76,
+          0.78
         ]
       },
       {
         "label": "Timing",
         "key": "tim",
         "cells": [
-          0.29,
-          -0.12,
+          0.32,
+          -0.07,
           1.0,
-          0.69,
-          0.2,
-          0.35,
-          -0.25
+          0.67,
+          0.23,
+          0.39,
+          -0.21
         ]
       },
       {
         "label": "Trend",
         "key": "trd",
         "cells": [
-          0.28,
-          -0.19,
-          0.69,
+          0.27,
+          -0.2,
+          0.67,
           1.0,
           -0.5,
-          0.22,
-          -0.46
+          0.2,
+          -0.47
         ]
       },
       {
         "label": "Instap",
         "key": "ent",
         "cells": [
-          -0.1,
-          0.09,
-          0.2,
+          -0.03,
+          0.11,
+          0.23,
           -0.5,
           1.0,
-          0.05,
-          0.3
+          0.11,
+          0.33
         ]
       },
       {
         "label": "Composiet",
         "key": "comp",
         "cells": [
-          0.78,
-          0.72,
-          0.35,
-          0.22,
-          0.05,
+          0.84,
+          0.76,
+          0.39,
+          0.2,
+          0.11,
           1.0,
-          0.74
+          0.77
         ]
       },
       {
         "label": "Koopkans",
         "key": "opp",
         "cells": [
-          0.58,
-          0.72,
-          -0.25,
-          -0.46,
-          0.3,
-          0.74,
+          0.64,
+          0.78,
+          -0.21,
+          -0.47,
+          0.33,
+          0.77,
           1.0
         ]
       }
