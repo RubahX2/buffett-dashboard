@@ -1,7 +1,7 @@
 {
   "_meta": {
     "created": "2026-07-02T21:36:20.214972+02:00",
-    "lastUpdate": "2026-12-16T19:21:56.269262+01:00"
+    "lastUpdate": "2026-12-16T23:01:10.249462+01:00"
   },
   "records": {
     "monthly_pick:MU:2026-07-02": {
@@ -11886,7 +11886,7 @@
         "sellWeight": 13
       },
       "outcomes": {},
-      "episodeDays": 9
+      "episodeDays": 10
     },
     "strong_signal:SNAP:2026-12-11": {
       "ticker": "SNAP",
@@ -11913,7 +11913,7 @@
         "sellWeight": 13
       },
       "outcomes": {},
-      "episodeDays": 9
+      "episodeDays": 10
     },
     "strong_signal:BLK:2026-12-11": {
       "ticker": "BLK",
@@ -11967,7 +11967,7 @@
         "sellWeight": 27
       },
       "outcomes": {},
-      "episodeDays": 6
+      "episodeDays": 7
     },
     "strong_signal:NU:2026-12-15": {
       "ticker": "NU",
@@ -11994,7 +11994,7 @@
         "sellWeight": 15
       },
       "outcomes": {},
-      "episodeDays": 4
+      "episodeDays": 5
     },
     "caution:NET:2026-12-15": {
       "ticker": "NET",
@@ -12020,7 +12020,7 @@
         "sellWeight": 8
       },
       "outcomes": {},
-      "episodeDays": 2
+      "episodeDays": 3
     },
     "monthly_pick:META:2026-12-16": {
       "ticker": "META",
@@ -12181,15 +12181,15 @@
       },
       {
         "action": "VERKOOP",
-        "n": 27,
-        "pct": 29.3,
-        "verdict": "discriminerend",
-        "color": "green"
+        "n": 29,
+        "pct": 31.5,
+        "verdict": "weinig discriminerend",
+        "color": "orange"
       },
       {
         "action": "HOLD",
-        "n": 12,
-        "pct": 13.0,
+        "n": 13,
+        "pct": 14.1,
         "verdict": "discriminerend",
         "color": "green"
       },
@@ -12209,13 +12209,6 @@
       },
       {
         "action": "LICHT VERKOOP",
-        "n": 3,
-        "pct": 3.3,
-        "verdict": "discriminerend",
-        "color": "green"
-      },
-      {
-        "action": "NEUTRAAL",
         "n": 3,
         "pct": 3.3,
         "verdict": "discriminerend",
@@ -12252,11 +12245,11 @@
         "cells": [
           1.0,
           0.39,
-          0.37,
-          0.3,
-          -0.12,
+          0.38,
+          0.29,
+          -0.05,
           0.85,
-          0.65
+          0.62
         ]
       },
       {
@@ -12265,50 +12258,50 @@
         "cells": [
           0.39,
           1.0,
-          -0.08,
+          -0.05,
           -0.16,
-          0.03,
-          0.76,
-          0.77
+          0.06,
+          0.75,
+          0.76
         ]
       },
       {
         "label": "Timing",
         "key": "tim",
         "cells": [
-          0.37,
-          -0.08,
+          0.38,
+          -0.05,
           1.0,
-          0.72,
-          0.12,
-          0.4,
-          -0.25
+          0.71,
+          0.18,
+          0.43,
+          -0.26
         ]
       },
       {
         "label": "Trend",
         "key": "trd",
         "cells": [
-          0.3,
+          0.29,
           -0.16,
-          0.72,
+          0.71,
           1.0,
-          -0.51,
+          -0.46,
           0.25,
-          -0.47
+          -0.48
         ]
       },
       {
         "label": "Instap",
         "key": "ent",
         "cells": [
-          -0.12,
-          0.03,
-          0.12,
-          -0.51,
+          -0.05,
+          0.06,
+          0.18,
+          -0.46,
           1.0,
-          -0.04,
-          0.24
+          0.03,
+          0.22
         ]
       },
       {
@@ -12316,24 +12309,24 @@
         "key": "comp",
         "cells": [
           0.85,
-          0.76,
-          0.4,
+          0.75,
+          0.43,
           0.25,
-          -0.04,
+          0.03,
           1.0,
-          0.74
+          0.72
         ]
       },
       {
         "label": "Koopkans",
         "key": "opp",
         "cells": [
-          0.65,
-          0.77,
-          -0.25,
-          -0.47,
-          0.24,
-          0.74,
+          0.62,
+          0.76,
+          -0.26,
+          -0.48,
+          0.22,
+          0.72,
           1.0
         ]
       }
@@ -13522,7 +13515,7 @@
         "ASMI": "STERK VERKOOP",
         "MU": "LICHT KOOP",
         "GOOGL": "STERK VERKOOP",
-        "AMZN": "NEUTRAAL",
+        "AMZN": "VERKOOP",
         "ORCL": "VERKOOP",
         "KO": "KOOP",
         "MC": "VERKOOP",
@@ -13568,8 +13561,8 @@
         "BLK": "KOOP",
         "BABA": "VERKOOP",
         "NABTESCO": "STERK VERKOOP",
-        "HARMONIC": "NEUTRAAL",
-        "KEYENCE": "NEUTRAAL",
+        "HARMONIC": "VERKOOP",
+        "KEYENCE": "VERKOOP",
         "FANUC": "STERK VERKOOP",
         "YASKAWA": "STERK VERKOOP",
         "SOFTBANK": "STERK VERKOOP",
@@ -13589,7 +13582,7 @@
         "QBTS": "STERK VERKOOP",
         "UBTECH": "VERKOOP",
         "SYM": "STERK VERKOOP",
-        "SERV": "VERKOOP",
+        "SERV": "HOLD",
         "RR": "VERKOOP",
         "PL": "STERK VERKOOP",
         "RDDT": "VERKOOP",
