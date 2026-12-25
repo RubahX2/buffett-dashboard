@@ -1,29 +1,8 @@
 {
-  "generatedAt": "2026-12-25T01:27:50.626685+01:00",
-  "generatedAtHuman": "Friday 25 December 2026 om 01:27",
+  "generatedAt": "2026-12-25T16:09:46.814470+01:00",
+  "generatedAtHuman": "Friday 25 December 2026 om 16:09",
   "periodLabel": "sinds ~1 week geleden",
   "changes": [
-    {
-      "ticker": "DIE",
-      "daysAgo": 7,
-      "changes": [
-        {
-          "type": "composite",
-          "dir": "down",
-          "text": "Composiet 52 \u2193 37"
-        },
-        {
-          "type": "valuation",
-          "dir": "neutral",
-          "text": "Waardering: Neutraal (PEG 1.5\u20132.5) \u2192 Duur (PEG > 3.5)"
-        },
-        {
-          "type": "signal",
-          "dir": "down",
-          "text": "Signaal: STERK KOOP \u2192 LICHT VERKOOP"
-        }
-      ]
-    },
     {
       "ticker": "HARMONIC",
       "daysAgo": 7,
@@ -31,59 +10,17 @@
         {
           "type": "composite",
           "dir": "down",
-          "text": "Composiet 28 \u2193 20"
+          "text": "Composiet 28 \u2193 23"
         },
         {
           "type": "signal",
           "dir": "neutral",
-          "text": "Signaal: VERKOOP \u2192 LICHT KOOP"
+          "text": "Signaal: VERKOOP \u2192 CAUTION (overextended)"
         },
         {
           "type": "price",
           "dir": "up",
-          "text": "Koers +16.9% deze week ($5977\u2192$6988)"
-        }
-      ]
-    },
-    {
-      "ticker": "KEYENCE",
-      "daysAgo": 7,
-      "changes": [
-        {
-          "type": "composite",
-          "dir": "up",
-          "text": "Composiet 43 \u2191 72"
-        },
-        {
-          "type": "valuation",
-          "dir": "neutral",
-          "text": "Waardering: Duur (PEG > 3.5) \u2192 Aantrekkelijk (PEG < 1)"
-        },
-        {
-          "type": "signal",
-          "dir": "neutral",
-          "text": "Signaal: VERKOOP \u2192 KOOP"
-        }
-      ]
-    },
-    {
-      "ticker": "SOFTBANK",
-      "daysAgo": 7,
-      "changes": [
-        {
-          "type": "composite",
-          "dir": "up",
-          "text": "Composiet 30 \u2191 52"
-        },
-        {
-          "type": "valuation",
-          "dir": "neutral",
-          "text": "Waardering: Duur (PEG > 3.5) \u2192 Aantrekkelijk (PEG < 1)"
-        },
-        {
-          "type": "price",
-          "dir": "up",
-          "text": "Koers +8.2% deze week ($4189\u2192$4534)"
+          "text": "Koers +15.2% deze week ($5977\u2192$6884)"
         }
       ]
     },
@@ -109,38 +46,6 @@
       ]
     },
     {
-      "ticker": "ASML",
-      "daysAgo": 7,
-      "changes": [
-        {
-          "type": "composite",
-          "dir": "down",
-          "text": "Composiet 56 \u2193 51"
-        },
-        {
-          "type": "valuation",
-          "dir": "neutral",
-          "text": "Waardering: Aan de dure kant (PEG 2.5\u20133.5) \u2192 Duur (PEG > 3.5)"
-        }
-      ]
-    },
-    {
-      "ticker": "ASMI",
-      "daysAgo": 7,
-      "changes": [
-        {
-          "type": "composite",
-          "dir": "down",
-          "text": "Composiet 67 \u2193 46"
-        },
-        {
-          "type": "valuation",
-          "dir": "neutral",
-          "text": "Waardering: Redelijk (PEG 1\u20131.5) \u2192 Duur (PEG > 3.5)"
-        }
-      ]
-    },
-    {
       "ticker": "BNGO",
       "daysAgo": 7,
       "changes": [
@@ -153,22 +58,6 @@
           "type": "signal",
           "dir": "neutral",
           "text": "Signaal: VERKOOP \u2192 STERK VERKOOP"
-        }
-      ]
-    },
-    {
-      "ticker": "GAW",
-      "daysAgo": 7,
-      "changes": [
-        {
-          "type": "composite",
-          "dir": "down",
-          "text": "Composiet 55 \u2193 43"
-        },
-        {
-          "type": "valuation",
-          "dir": "neutral",
-          "text": "Waardering: Neutraal (PEG 1.5\u20132.5) \u2192 Duur (PEG > 3.5)"
         }
       ]
     },
@@ -189,34 +78,18 @@
       ]
     },
     {
-      "ticker": "ADM",
+      "ticker": "KPG",
       "daysAgo": 7,
       "changes": [
         {
-          "type": "composite",
-          "dir": "down",
-          "text": "Composiet 57 \u2193 48"
+          "type": "signal",
+          "dir": "neutral",
+          "text": "Signaal: VERKOOP \u2192 HOLD"
         },
         {
-          "type": "valuation",
-          "dir": "neutral",
-          "text": "Waardering: Neutraal (PEG 1.5\u20132.5) \u2192 Duur (PEG > 3.5)"
-        }
-      ]
-    },
-    {
-      "ticker": "III",
-      "daysAgo": 7,
-      "changes": [
-        {
-          "type": "composite",
+          "type": "rsi",
           "dir": "down",
-          "text": "Composiet 69 \u2193 44"
-        },
-        {
-          "type": "valuation",
-          "dir": "neutral",
-          "text": "Waardering: Aantrekkelijk (PEG < 1) \u2192 Duur (PEG > 3.5)"
+          "text": "RSI weekly overbought (86)"
         }
       ]
     },
@@ -253,22 +126,6 @@
       ]
     },
     {
-      "ticker": "YASKAWA",
-      "daysAgo": 7,
-      "changes": [
-        {
-          "type": "composite",
-          "dir": "down",
-          "text": "Composiet 18 \u2193 12"
-        },
-        {
-          "type": "price",
-          "dir": "up",
-          "text": "Koers +11.6% deze week ($4089\u2192$4563)"
-        }
-      ]
-    },
-    {
       "ticker": "RGTI",
       "daysAgo": 7,
       "changes": [
@@ -297,22 +154,6 @@
           "type": "valuation",
           "dir": "neutral",
           "text": "Waardering: Aantrekkelijk (PEG < 1) \u2192 Redelijk (PEG 1\u20131.5)"
-        }
-      ]
-    },
-    {
-      "ticker": "ADYEN",
-      "daysAgo": 7,
-      "changes": [
-        {
-          "type": "composite",
-          "dir": "down",
-          "text": "Composiet 61 \u2193 39"
-        },
-        {
-          "type": "valuation",
-          "dir": "neutral",
-          "text": "Waardering: Redelijk (PEG 1\u20131.5) \u2192 Duur (PEG > 3.5)"
         }
       ]
     },
@@ -410,13 +251,13 @@
       ]
     },
     {
-      "ticker": "SOF",
+      "ticker": "DIE",
       "daysAgo": 7,
       "changes": [
         {
-          "type": "valuation",
+          "type": "signal",
           "dir": "neutral",
-          "text": "Waardering: Aan de dure kant (PEG 2.5\u20133.5) \u2192 Duur (PEG > 3.5)"
+          "text": "Signaal: STERK KOOP \u2192 LICHT KOOP"
         }
       ]
     },
@@ -427,7 +268,18 @@
         {
           "type": "price",
           "dir": "up",
-          "text": "Koers +11.2% deze week ($4034\u2192$4486)"
+          "text": "Koers +11.5% deze week ($4034\u2192$4496)"
+        }
+      ]
+    },
+    {
+      "ticker": "KEYENCE",
+      "daysAgo": 7,
+      "changes": [
+        {
+          "type": "signal",
+          "dir": "neutral",
+          "text": "Signaal: VERKOOP \u2192 KOOP"
         }
       ]
     },
@@ -438,7 +290,18 @@
         {
           "type": "price",
           "dir": "up",
-          "text": "Koers +10.3% deze week ($5712\u2192$6302)"
+          "text": "Koers +9.1% deze week ($5712\u2192$6232)"
+        }
+      ]
+    },
+    {
+      "ticker": "YASKAWA",
+      "daysAgo": 7,
+      "changes": [
+        {
+          "type": "price",
+          "dir": "up",
+          "text": "Koers +11.1% deze week ($4089\u2192$4541)"
         }
       ]
     },
@@ -575,6 +438,17 @@
       ]
     },
     {
+      "ticker": "ADYEN",
+      "daysAgo": 7,
+      "changes": [
+        {
+          "type": "valuation",
+          "dir": "neutral",
+          "text": "Waardering: Redelijk (PEG 1\u20131.5) \u2192 Neutraal (PEG 1.5\u20132.5)"
+        }
+      ]
+    },
+    {
       "ticker": "DLO",
       "daysAgo": 7,
       "changes": [
@@ -619,6 +493,6 @@
       ]
     }
   ],
-  "changedCount": 45,
+  "changedCount": 39,
   "note": "Toont enkel wat veranderde t.o.v. ~7 dagen geleden. Geen wijzigingen = stabiele week."
 }
