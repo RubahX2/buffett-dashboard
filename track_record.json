@@ -1,7 +1,7 @@
 {
   "_meta": {
     "created": "2026-07-02T21:36:20.214972+02:00",
-    "lastUpdate": "2026-12-29T00:37:17.796012+01:00"
+    "lastUpdate": "2026-12-29T04:05:44.954504+01:00"
   },
   "records": {
     "monthly_pick:MU:2026-07-02": {
@@ -11597,6 +11597,13 @@
           "return": -1.95,
           "relativeReturn": null,
           "success": false
+        },
+        "4w": {
+          "exitDate": "2026-12-29",
+          "exitPrice": 4530.0,
+          "return": -24.72,
+          "relativeReturn": null,
+          "success": false
         }
       },
       "episodeDays": 13
@@ -12772,7 +12779,7 @@
         "sellWeight": 0
       },
       "outcomes": {},
-      "episodeDays": 12
+      "episodeDays": 13
     },
     "strong_signal:ROK:2026-12-24": {
       "ticker": "ROK",
@@ -12799,7 +12806,7 @@
         "sellWeight": 11
       },
       "outcomes": {},
-      "episodeDays": 7
+      "episodeDays": 8
     },
     "strong_signal:KPG:2026-12-29": {
       "ticker": "KPG",
@@ -12826,7 +12833,7 @@
         "sellWeight": 19
       },
       "outcomes": {},
-      "episodeDays": 1
+      "episodeDays": 2
     }
   },
   "accuracy": {
@@ -12870,10 +12877,10 @@
         "accuracyShown": true
       },
       "4w": {
-        "n": 205,
-        "avgReturn": -1.69,
+        "n": 206,
+        "avgReturn": -1.8,
         "avgRelativeReturn": -1.26,
-        "accuracy": 43.4,
+        "accuracy": 43.2,
         "status": "ok",
         "accuracyShown": true
       },
@@ -12957,8 +12964,8 @@
       },
       {
         "action": "KOOP",
-        "n": 9,
-        "pct": 9.8,
+        "n": 10,
+        "pct": 10.9,
         "verdict": "discriminerend",
         "color": "green"
       },
@@ -12970,14 +12977,14 @@
         "color": "green"
       },
       {
-        "action": "CAUTION (overextended)",
-        "n": 4,
-        "pct": 4.3,
+        "action": "HOLD",
+        "n": 3,
+        "pct": 3.3,
         "verdict": "discriminerend",
         "color": "green"
       },
       {
-        "action": "HOLD",
+        "action": "CAUTION (overextended)",
         "n": 3,
         "pct": 3.3,
         "verdict": "discriminerend",
@@ -13016,9 +13023,9 @@
           0.34,
           0.28,
           0.28,
-          -0.21,
+          -0.2,
           0.82,
-          0.55
+          0.56
         ]
       },
       {
@@ -13027,9 +13034,9 @@
         "cells": [
           0.34,
           1.0,
-          -0.11,
+          -0.08,
           -0.18,
-          0.04,
+          0.05,
           0.75,
           0.78
         ]
@@ -13039,12 +13046,12 @@
         "key": "tim",
         "cells": [
           0.28,
-          -0.11,
+          -0.08,
           1.0,
-          0.59,
-          0.16,
-          0.35,
-          -0.36
+          0.58,
+          0.18,
+          0.37,
+          -0.35
         ]
       },
       {
@@ -13053,7 +13060,7 @@
         "cells": [
           0.28,
           -0.18,
-          0.59,
+          0.58,
           1.0,
           -0.61,
           0.2,
@@ -13064,12 +13071,12 @@
         "label": "Instap",
         "key": "ent",
         "cells": [
-          -0.21,
-          0.04,
-          0.16,
+          -0.2,
+          0.05,
+          0.18,
           -0.61,
           1.0,
-          -0.05,
+          -0.03,
           0.24
         ]
       },
@@ -13079,9 +13086,9 @@
         "cells": [
           0.82,
           0.75,
-          0.35,
+          0.37,
           0.2,
-          -0.05,
+          -0.03,
           1.0,
           0.68
         ]
@@ -13090,9 +13097,9 @@
         "label": "Koopkans",
         "key": "opp",
         "cells": [
-          0.55,
+          0.56,
           0.78,
-          -0.36,
+          -0.35,
           -0.53,
           0.24,
           0.68,
@@ -13165,7 +13172,7 @@
     "BLK": null,
     "BABA": null,
     "NABTESCO": "sig:strong_signal:SELL",
-    "HARMONIC": "sig:caution:SELL",
+    "HARMONIC": null,
     "KEYENCE": null,
     "FANUC": null,
     "YASKAWA": null,
@@ -14330,7 +14337,7 @@
         "BLK": "KOOP",
         "BABA": "VERKOOP",
         "NABTESCO": "STERK VERKOOP",
-        "HARMONIC": "CAUTION (overextended)",
+        "HARMONIC": "KOOP",
         "KEYENCE": "LICHT KOOP",
         "FANUC": "NEUTRAAL",
         "YASKAWA": "VERKOOP",
