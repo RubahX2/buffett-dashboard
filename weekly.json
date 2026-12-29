@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T16:56:54.065600+01:00",
-  "generatedAtHuman": "Tuesday 29 December 2026 om 16:56",
+  "generatedAt": "2026-12-29T22:02:37.089609+01:00",
+  "generatedAtHuman": "Tuesday 29 December 2026 om 22:02",
   "periodLabel": "sinds ~1 week geleden",
   "changes": [
     {
@@ -10,7 +10,7 @@
         {
           "type": "composite",
           "dir": "down",
-          "text": "Composiet 42 \u2193 34"
+          "text": "Composiet 42 \u2193 31"
         },
         {
           "type": "valuation",
@@ -20,12 +20,12 @@
         {
           "type": "signal",
           "dir": "neutral",
-          "text": "Signaal: VERKOOP \u2192 STERK VERKOOP"
+          "text": "Signaal: VERKOOP \u2192 HOLD"
         },
         {
           "type": "price",
           "dir": "up",
-          "text": "Koers +202.4% deze week ($4\u2192$12)"
+          "text": "Koers +201.8% deze week ($4\u2192$12)"
         }
       ]
     },
@@ -42,6 +42,22 @@
           "type": "signal",
           "dir": "neutral",
           "text": "Signaal: VERKOOP \u2192 LICHT VERKOOP"
+        }
+      ]
+    },
+    {
+      "ticker": "CRWV",
+      "daysAgo": 7,
+      "changes": [
+        {
+          "type": "composite",
+          "dir": "up",
+          "text": "Composiet 32 \u2191 37"
+        },
+        {
+          "type": "price",
+          "dir": "up",
+          "text": "Koers +8.3% deze week ($52\u2192$56)"
         }
       ]
     },
@@ -78,34 +94,34 @@
       ]
     },
     {
-      "ticker": "PL",
+      "ticker": "RGTI",
       "daysAgo": 7,
       "changes": [
         {
-          "type": "composite",
-          "dir": "up",
-          "text": "Composiet 37 \u2191 42"
-        },
-        {
           "type": "signal",
           "dir": "neutral",
-          "text": "Signaal: STERK VERKOOP \u2192 VERKOOP"
+          "text": "Signaal: LICHT VERKOOP \u2192 VERKOOP"
+        },
+        {
+          "type": "price",
+          "dir": "down",
+          "text": "Koers -8.9% deze week ($12\u2192$11)"
         }
       ]
     },
     {
-      "ticker": "META",
+      "ticker": "PL",
       "daysAgo": 7,
       "changes": [
         {
-          "type": "composite",
-          "dir": "up",
-          "text": "Composiet 72 \u2191 77"
+          "type": "signal",
+          "dir": "neutral",
+          "text": "Signaal: STERK VERKOOP \u2192 VERKOOP"
         },
         {
-          "type": "valuation",
-          "dir": "neutral",
-          "text": "Waardering: Redelijk (PEG 1\u20131.5) \u2192 Aantrekkelijk (PEG < 1)"
+          "type": "price",
+          "dir": "down",
+          "text": "Koers -9.8% deze week ($13\u2192$12)"
         }
       ]
     },
@@ -160,7 +176,7 @@
         {
           "type": "signal",
           "dir": "neutral",
-          "text": "Signaal: LICHT KOOP \u2192 NEUTRAAL"
+          "text": "Signaal: LICHT KOOP \u2192 KOOP"
         }
       ]
     },
@@ -194,17 +210,6 @@
           "type": "signal",
           "dir": "neutral",
           "text": "Signaal: LICHT KOOP \u2192 KOOP"
-        }
-      ]
-    },
-    {
-      "ticker": "CRWV",
-      "daysAgo": 7,
-      "changes": [
-        {
-          "type": "price",
-          "dir": "up",
-          "text": "Koers +10.2% deze week ($52\u2192$57)"
         }
       ]
     },
@@ -286,17 +291,6 @@
       ]
     },
     {
-      "ticker": "BLK",
-      "daysAgo": 7,
-      "changes": [
-        {
-          "type": "composite",
-          "dir": "up",
-          "text": "Composiet 63 \u2191 68"
-        }
-      ]
-    },
-    {
       "ticker": "BABA",
       "daysAgo": 7,
       "changes": [
@@ -341,28 +335,6 @@
       ]
     },
     {
-      "ticker": "RGTI",
-      "daysAgo": 7,
-      "changes": [
-        {
-          "type": "signal",
-          "dir": "neutral",
-          "text": "Signaal: LICHT VERKOOP \u2192 VERKOOP"
-        }
-      ]
-    },
-    {
-      "ticker": "UBTECH",
-      "daysAgo": 7,
-      "changes": [
-        {
-          "type": "price",
-          "dir": "down",
-          "text": "Koers -8.9% deze week ($78\u2192$72)"
-        }
-      ]
-    },
-    {
       "ticker": "SERV",
       "daysAgo": 7,
       "changes": [
@@ -396,6 +368,17 @@
       ]
     },
     {
+      "ticker": "META",
+      "daysAgo": 7,
+      "changes": [
+        {
+          "type": "valuation",
+          "dir": "neutral",
+          "text": "Waardering: Redelijk (PEG 1\u20131.5) \u2192 Aantrekkelijk (PEG < 1)"
+        }
+      ]
+    },
+    {
       "ticker": "VST",
       "daysAgo": 7,
       "changes": [
@@ -403,17 +386,6 @@
           "type": "signal",
           "dir": "neutral",
           "text": "Signaal: STERK VERKOOP \u2192 VERKOOP"
-        }
-      ]
-    },
-    {
-      "ticker": "MC",
-      "daysAgo": 7,
-      "changes": [
-        {
-          "type": "price",
-          "dir": "down",
-          "text": "Koers -78.4% deze week ($368\u2192$80)"
         }
       ]
     },
@@ -435,7 +407,7 @@
         {
           "type": "signal",
           "dir": "neutral",
-          "text": "Signaal: VERKOOP \u2192 LICHT KOOP"
+          "text": "Signaal: VERKOOP \u2192 HOLD"
         }
       ]
     },
@@ -446,7 +418,7 @@
         {
           "type": "signal",
           "dir": "neutral",
-          "text": "Signaal: LICHT KOOP \u2192 HOLD"
+          "text": "Signaal: LICHT KOOP \u2192 KOOP"
         }
       ]
     },
@@ -473,6 +445,6 @@
       ]
     }
   ],
-  "changedCount": 39,
+  "changedCount": 36,
   "note": "Toont enkel wat veranderde t.o.v. ~7 dagen geleden. Geen wijzigingen = stabiele week."
 }
