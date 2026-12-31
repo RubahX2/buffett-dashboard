@@ -1,7 +1,7 @@
 {
   "_meta": {
     "created": "2026-07-02T21:36:20.214972+02:00",
-    "lastUpdate": "2026-12-31T16:43:33.288899+01:00"
+    "lastUpdate": "2026-12-31T21:46:23.832643+01:00"
   },
   "records": {
     "monthly_pick:MU:2026-07-02": {
@@ -13093,7 +13093,7 @@
         "sellWeight": 2
       },
       "outcomes": {},
-      "episodeDays": 2
+      "episodeDays": 3
     }
   },
   "accuracy": {
@@ -13205,8 +13205,8 @@
     "baseRates": [
       {
         "action": "VERKOOP",
-        "n": 32,
-        "pct": 34.8,
+        "n": 33,
+        "pct": 35.9,
         "verdict": "weinig discriminerend",
         "color": "orange"
       },
@@ -13246,14 +13246,14 @@
         "color": "green"
       },
       {
-        "action": "NEUTRAAL",
-        "n": 4,
-        "pct": 4.3,
+        "action": "CAUTION (overextended)",
+        "n": 3,
+        "pct": 3.3,
         "verdict": "discriminerend",
         "color": "green"
       },
       {
-        "action": "CAUTION (overextended)",
+        "action": "NEUTRAAL",
         "n": 3,
         "pct": 3.3,
         "verdict": "discriminerend",
@@ -13283,11 +13283,11 @@
         "cells": [
           1.0,
           0.36,
-          0.34,
+          0.36,
           0.24,
-          -0.04,
+          -0.0,
           0.82,
-          0.6
+          0.59
         ]
       },
       {
@@ -13296,24 +13296,24 @@
         "cells": [
           0.36,
           1.0,
-          0.05,
-          -0.16,
-          0.18,
-          0.76,
-          0.77
+          0.02,
+          -0.17,
+          0.17,
+          0.75,
+          0.78
         ]
       },
       {
         "label": "Timing",
         "key": "tim",
         "cells": [
-          0.34,
-          0.05,
+          0.36,
+          0.02,
           1.0,
-          0.64,
+          0.63,
           0.17,
-          0.47,
-          -0.22
+          0.48,
+          -0.24
         ]
       },
       {
@@ -13321,25 +13321,25 @@
         "key": "trd",
         "cells": [
           0.24,
-          -0.16,
-          0.64,
+          -0.17,
+          0.63,
           1.0,
-          -0.59,
-          0.2,
-          -0.5
+          -0.6,
+          0.19,
+          -0.53
         ]
       },
       {
         "label": "Instap",
         "key": "ent",
         "cells": [
-          -0.04,
-          0.18,
+          -0.0,
           0.17,
-          -0.59,
+          0.17,
+          -0.6,
           1.0,
-          0.13,
-          0.36
+          0.15,
+          0.39
         ]
       },
       {
@@ -13347,10 +13347,10 @@
         "key": "comp",
         "cells": [
           0.82,
-          0.76,
-          0.47,
-          0.2,
-          0.13,
+          0.75,
+          0.48,
+          0.19,
+          0.15,
           1.0,
           0.7
         ]
@@ -13359,11 +13359,11 @@
         "label": "Koopkans",
         "key": "opp",
         "cells": [
-          0.6,
-          0.77,
-          -0.22,
-          -0.5,
-          0.36,
+          0.59,
+          0.78,
+          -0.24,
+          -0.53,
+          0.39,
           0.7,
           1.0
         ]
@@ -14626,7 +14626,7 @@
         "RDDT": "VERKOOP",
         "NOW": "VERKOOP",
         "GILD": "KOOP",
-        "DDOG": "NEUTRAAL",
+        "DDOG": "VERKOOP",
         "ARCC": "STERK VERKOOP",
         "ONON": "HOLD",
         "ARCG": "HOLD"
